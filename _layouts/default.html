@@ -19,6 +19,10 @@
 <a href="{{ '/journal/' | relative_url }}"{% if page.section == 'journal' %} aria-current="page"{% endif %}>Journal</a>
 <a href="{{ '/handwriting/' | relative_url }}"{% if page.section == 'handwriting' %} aria-current="page"{% endif %}>Handwriting</a>
 </nav></div></header>
+{% if page.section == 'well-read' %}<div class="sub"><nav class="wrap" aria-label="Well Read">
+<a href="{{ '/library/' | relative_url }}"{% if page.title == 'Library' %} aria-current="page"{% endif %}>Library</a>
+<a href="{{ '/reading-notes/' | relative_url }}"{% if page.title == 'Reading Notes' %} aria-current="page"{% endif %}>Reading Notes</a>
+</nav></div>{% endif %}
 <main class="wrap">{{ content }}</main>
 <footer class="wrap">Written by {{ site.author }}.</footer>
 </body>
