@@ -2,7 +2,7 @@
 @media(prefers-color-scheme:dark){:root{--ground:#14202d;--ink:#e6edf3;--blue:#9cc3e4;--line:#3b5167;--soft:#aebdca}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--ground);color:var(--ink);font:1.0625rem/1.7 "Libre Caslon Text",Baskerville,Georgia,serif}
-.wrap{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+.wrap{max-width:42rem;margin-inline:auto;padding-inline:1.25rem}
 .mast{background:#2f5f8a;color:#fff;padding:1.5rem 0 1rem}
 .mast a{color:#fff;text-decoration:none}
 .name{font:1.75rem/1.2 "Libre Caslon Display",Baskerville,Georgia,serif}
@@ -37,7 +37,9 @@ img{max-width:100%;height:auto}
 blockquote{margin:1.5rem 0;padding-left:1.25rem;border-left:1px solid var(--line)}
 footer{margin-top:4rem;padding-bottom:2rem;font-size:.9rem}
 nav a[aria-current]{text-decoration:underline;text-underline-offset:.3em}
-.up{margin:2rem 0 -1.5rem;font-size:.95rem}
+.sub{border-bottom:1px solid var(--line)}
+.sub nav{margin-top:0;padding-block:.35rem}
+.sub a{text-decoration:none}
 .rooms{list-style:none;padding:0}
 .rooms li{padding:1rem 0;border-bottom:1px solid var(--line)}
 .rooms a{display:block;font:1.8rem/1.3 "Libre Caslon Display",Baskerville,Georgia,serif}
