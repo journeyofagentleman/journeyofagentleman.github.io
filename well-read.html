@@ -1,0 +1,18 @@
+---
+layout: default
+title: Well Read
+section: well-read
+permalink: /well-read/
+---
+{% assign c = site.data.classics %}{% capture r %}{% include count.html list=c.read %}{% endcapture %}{% capture u %}{% include count.html list=c.to_read %}{% endcapture %}{% assign total = r | plus: u %}
+{% for p in site.posts %}{% if p.title == "Why a Gentleman Should Be Well Read" %}<h1>{{ p.title }}</h1>
+{{ p.content }}{% endif %}{% endfor %}
+<section class="tally">
+<p class="big">{{ r | strip }} <span>of {{ total }} classics read</span></p>
+<progress value="{{ r | strip }}" max="{{ total }}">{{ r | strip }} of {{ total }}</progress>
+<p>On loan from the library: <cite>{{ site.on_loan }}</cite>.</p>
+</section>
+<ul class="rooms">
+<li><a href="{{ '/library/' | relative_url }}">Library</a> The classics, the books a gentleman should read, and the poems worth knowing.</li>
+<li><a href="{{ '/reading-notes/' | relative_url }}">Reading Notes</a> The plot in brief, the people in it, and whether it deserves your time.</li>
+</ul>

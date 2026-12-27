@@ -14,10 +14,10 @@
 <header class="mast"><div class="wrap">
 <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
 <nav aria-label="Main">
-<a href="{{ '/journal/' | relative_url }}">Journal</a>
-<a href="{{ '/library/' | relative_url }}">Library</a>
-<a href="{{ '/reading-notes/' | relative_url }}">Reading Notes</a>
-<a href="{{ '/handwriting/' | relative_url }}">Handwriting</a>
+<a href="{{ '/' | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>Home</a>
+<a href="{{ '/well-read/' | relative_url }}"{% if page.section == 'well-read' %} aria-current="true"{% endif %}>Well Read</a>
+<a href="{{ '/journal/' | relative_url }}"{% if page.section == 'journal' %} aria-current="page"{% endif %}>Journal</a>
+<a href="{{ '/handwriting/' | relative_url }}"{% if page.section == 'handwriting' %} aria-current="page"{% endif %}>Handwriting</a>
 </nav></div></header>
 <main class="wrap">{{ content }}</main>
 <footer class="wrap">Written by {{ site.author }}.</footer>
