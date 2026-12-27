@@ -1,0 +1,8 @@
+title: Journey of a Gentleman
+author: A Gentleman
+description: Books, verse and penmanship, by a gentleman in progress.
+permalink: /:year/:month/:title/
+# Publishes posts even when your local date is ahead of GitHub's clock
+future: true
+on_loan: Vanity Fair
+exclude: [README.md]

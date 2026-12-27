@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign c = site.data.classics %}{% capture r %}{% include count.html list=c.read %}{% endcapture %}{% capture u %}{% include count.html list=c.to_read %}{% endcapture %}{% assign total = r | plus: u %}
+<section class="intro">
+<h1>A gentleman ought to be well read.</h1>
+<p>He should write a fair hand, too. This is a record of one man attempting both: a hundred classics, a good deal of verse, and a pen that does not always do as it is told.</p>
+</section>
+<section class="tally">
+<p class="big">{{ r | strip }} <span>of {{ total }} classics read</span></p>
+<progress value="{{ r | strip }}" max="{{ total }}">{{ r | strip }} of {{ total }}</progress>
+<p>On loan from the library: <cite>{{ site.on_loan }}</cite>. <a href="{{ '/library/' | relative_url }}">See the full list</a></p>
+</section>
+<section><h2>Latest entries</h2>
+{% assign latest = site.posts | slice: 0, 5 %}{% include posts.html posts=latest empty="The first entry is on its way." %}
+</section>

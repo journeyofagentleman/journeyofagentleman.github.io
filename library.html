@@ -1,0 +1,19 @@
+---
+layout: page
+title: Library
+permalink: /library/
+---
+{% assign c = site.data.classics %}
+<p class="lead">Three lists: the classics, the books a gentleman should read, and the poems worth knowing.</p>
+<p class="jump"><a href="#classics">Classics</a> <a href="#gentleman">A gentleman's books</a> <a href="#poems">Poems</a></p>
+<section id="classics"><h2>The classics</h2>
+<p>There is no official list of the hundred greatest. This is mine.</p>
+<h3>Read ({% include count.html list=c.read %})</h3>
+<dl>{% for x in c.read %}<div><dt>{{ x.a }}</dt><dd>{% for t in x.t %}<cite>{{ t | escape }}</cite>{% endfor %}</dd></div>{% endfor %}</dl>
+<h3>To read ({% include count.html list=c.to_read %})</h3>
+<dl>{% for x in c.to_read %}<div><dt>{{ x.a }}</dt><dd>{% for t in x.t %}<cite>{{ t | escape }}</cite>{% endfor %}</dd></div>{% endfor %}</dl></section>
+<section id="gentleman"><h2>Books a gentleman should read</h2>
+<p>Mostly the Greek and Latin authors he would have met at school, with a few additions on conduct and power.</p>
+<dl>{% for x in site.data.gentleman %}<div><dt>{{ x.a }}</dt><dd><cite>{{ x.t }}</cite>{% if x.read %}<span class="done">Read</span>{% endif %}</dd></div>{% endfor %}</dl></section>
+<section id="poems"><h2>Famous poems</h2>
+{% for e in site.data.poems %}<h3>{{ e.era }}</h3><dl>{% for x in e.poems %}<div><dt>{{ x.a }}</dt><dd><cite>{{ x.t }}</cite></dd></div>{% endfor %}</dl>{% endfor %}</section>
