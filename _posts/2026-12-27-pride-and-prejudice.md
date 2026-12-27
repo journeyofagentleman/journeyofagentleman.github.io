@@ -6,17 +6,7 @@ section: well-read
 ---
 **Jane Austen, 1813. Verdict: a must.** If you read only one novel from the Regency, read this one. It is sharp, funny and shorter than its reputation, and it has more to say about being a gentleman than most books written on the subject.
 
-## Jane Austen
-
-Jane Austen was born in 1775 in Steventon, a small Hampshire village where her father was the rector. She was the seventh of eight children, in a bookish family that was respectable but never rich.
-
-She never married. In 1802 she accepted a proposal from Harris Bigg-Wither, heir to a comfortable estate, and changed her mind by the next morning. She knew exactly what a woman gave up by refusing a man with money.
-
-Her novels were published without her name. The first, *Sense and Sensibility*, was simply "By a Lady". *Pride and Prejudice* followed in January 1813. She had sold the rights outright for £110, so its success made her publisher a good deal more than it made her. She died in 1817, aged only 41.
-
-There is a good deal more to tell, and I have told it in [Jane Austen: Her Life, Her World and Her Books](/2026/12/jane-austen/).
-
-## The world she lived in
+## The world Jane Austen lived in
 
 The Regency proper ran from 1811 to 1820, when George III was too ill to rule and his son governed in his place as Prince Regent. Three things about the time help to make sense of the book.
 
