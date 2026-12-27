@@ -1,0 +1,11 @@
+---
+layout: default
+section: home
+---
+<section class="intro">
+<h1>The making of a gentleman, by degrees.</h1>
+<p>This is a record of one man's attempt to become better read, write a fairer hand, and improve himself generally along the way.</p>
+</section>
+<section><h2>Latest entries</h2>
+{% assign latest = site.categories.journal | slice: 0, 5 %}{% include posts.html posts=latest empty="The first entry is on its way." %}
+</section>
