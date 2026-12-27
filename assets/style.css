@@ -43,3 +43,5 @@ nav a[aria-current]{text-decoration:underline;text-underline-offset:.3em}
 .rooms{list-style:none;padding:0}
 .rooms li{padding:1rem 0;border-bottom:1px solid var(--line)}
 .rooms a{display:block;font:1.8rem/1.3 "Libre Caslon Display",Baskerville,Georgia,serif}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line)}
