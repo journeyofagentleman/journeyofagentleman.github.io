@@ -1,0 +1,41 @@
+- era: Before the Romantics
+  poems:
+    - {a: William Shakespeare, t: Sonnet 18}
+    - {a: William Shakespeare, t: Sonnet 116}
+    - {a: John Donne, t: "Death, Be Not Proud"}
+    - {a: Andrew Marvell, t: To His Coy Mistress}
+    - {a: Thomas Gray, t: Elegy Written in a Country Churchyard}
+- era: The Romantics
+  poems:
+    - {a: William Blake, t: The Tyger}
+    - {a: William Wordsworth, t: I Wandered Lonely as a Cloud}
+    - {a: William Wordsworth, t: Tintern Abbey}
+    - {a: Samuel Taylor Coleridge, t: Kubla Khan}
+    - {a: Samuel Taylor Coleridge, t: The Rime of the Ancient Mariner}
+    - {a: Lord Byron, t: She Walks in Beauty}
+    - {a: Lord Byron, t: Don Juan}
+    - {a: Percy Shelley, t: Ozymandias}
+    - {a: Percy Shelley, t: Ode to the West Wind}
+    - {a: John Keats, t: To Autumn}
+    - {a: John Keats, t: Ode to a Nightingale}
+- era: Victorian and Edwardian
+  poems:
+    - {a: "Alfred, Lord Tennyson", t: Ulysses}
+    - {a: "Alfred, Lord Tennyson", t: The Charge of the Light Brigade}
+    - {a: Robert Browning, t: My Last Duchess}
+    - {a: Elizabeth Barrett Browning, t: "How Do I Love Thee?"}
+    - {a: Matthew Arnold, t: Dover Beach}
+    - {a: W. E. Henley, t: Invictus}
+    - {a: Rudyard Kipling, t: If—}
+- era: American
+  poems:
+    - {a: Edgar Allan Poe, t: The Raven}
+    - {a: Walt Whitman, t: "O Captain! My Captain!"}
+    - {a: Emily Dickinson, t: Because I could not stop for Death}
+    - {a: Robert Frost, t: The Road Not Taken}
+- era: First World War and after
+  poems:
+    - {a: Wilfred Owen, t: Dulce et Decorum Est}
+    - {a: John McCrae, t: In Flanders Fields}
+    - {a: W. B. Yeats, t: The Second Coming}
+    - {a: Dylan Thomas, t: Do Not Go Gentle into That Good Night}

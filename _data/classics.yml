@@ -1,0 +1,80 @@
+read:
+  - {a: Jane Austen, t: [Emma, Mansfield Park, Northanger Abbey, Persuasion, Pride and Prejudice, Sense and Sensibility]}
+  - {a: J. M. Barrie, t: [Peter Pan]}
+  - {a: Charlotte Brontë, t: [Jane Eyre]}
+  - {a: Emily Brontë, t: [Wuthering Heights]}
+  - {a: Richard Burton, t: [The Arabian Nights]}
+  - {a: Lewis Carroll, t: ["Alice's Adventures in Wonderland", Through the Looking-Glass]}
+  - {a: Cicero, t: [Selected Works]}
+  - {a: Daniel Defoe, t: [Moll Flanders, Robinson Crusoe]}
+  - {a: Charles Dickens, t: [A Christmas Carol, A Tale of Two Cities, David Copperfield, Great Expectations, Oliver Twist]}
+  - {a: Arthur Conan Doyle, t: [A Study in Scarlet, The Adventures of Sherlock Holmes]}
+  - {a: George Eliot, t: [Middlemarch, The Mill on the Floss]}
+  - {a: F. Scott Fitzgerald, t: [The Great Gatsby]}
+  - {a: Gustave Flaubert, t: [Madame Bovary]}
+  - {a: Kenneth Grahame, t: [The Wind in the Willows]}
+  - {a: Aldous Huxley, t: [Brave New World]}
+  - {a: Harper Lee, t: [To Kill a Mockingbird]}
+  - {a: Herman Melville, t: [Moby-Dick]}
+  - {a: Baroness Orczy, t: [The Scarlet Pimpernel]}
+  - {a: George Orwell, t: ["1984", Animal Farm]}
+  - {a: Antoine de Saint-Exupéry, t: [The Little Prince]}
+  - {a: William Shakespeare, t: [Macbeth]}
+  - {a: Mary Shelley, t: [Frankenstein]}
+  - {a: John Steinbeck, t: [The Grapes of Wrath]}
+  - {a: Robert Louis Stevenson, t: [The Strange Case of Dr. Jekyll & Mr. Hyde, Treasure Island]}
+  - {a: Bram Stoker, t: [Dracula]}
+  - {a: Jonathan Swift, t: ["Gulliver's Travels"]}
+  - {a: Henry David Thoreau, t: [Walden]}
+  - {a: Leo Tolstoy, t: [Anna Karenina]}
+  - {a: Mark Twain, t: [The Adventures of Huckleberry Finn, The Adventures of Tom Sawyer]}
+  - {a: Jules Verne, t: [Around the World in 80 Days, Twenty Thousand Leagues Under the Sea]}
+  - {a: H. G. Wells, t: [The Time Machine, The War of the Worlds]}
+  - {a: Edith Wharton, t: [The Age of Innocence]}
+  - {a: E. B. White, t: ["Charlotte's Web"]}
+  - {a: Oscar Wilde, t: [The Picture of Dorian Gray]}
+  - {a: P. G. Wodehouse, t: [My Man Jeeves, The Code of the Woosters]}
+to_read:
+  - {a: Chinua Achebe, t: [Things Fall Apart]}
+  - {a: Louisa May Alcott, t: [Little Women]}
+  - {a: Anonymous, t: [Beowulf, Sir Gawain and the Green Knight]}
+  - {a: Ray Bradbury, t: [Fahrenheit 451]}
+  - {a: Anne Brontë, t: [The Tenant of Wildfell Hall]}
+  - {a: Frances Hodgson Burnett, t: [The Secret Garden]}
+  - {a: Albert Camus, t: [The Stranger]}
+  - {a: Miguel de Cervantes, t: [Don Quixote]}
+  - {a: Geoffrey Chaucer, t: [The Canterbury Tales]}
+  - {a: Wilkie Collins, t: [The Woman in White]}
+  - {a: Joseph Conrad, t: [Heart of Darkness]}
+  - {a: James Fenimore Cooper, t: [The Last of the Mohicans]}
+  - {a: Dante Alighieri, t: [The Divine Comedy]}
+  - {a: Charles Dickens, t: [Bleak House]}
+  - {a: Fyodor Dostoevsky, t: [Crime and Punishment, The Brothers Karamazov]}
+  - {a: Arthur Conan Doyle, t: [The Hound of the Baskervilles]}
+  - {a: Daphne du Maurier, t: [Rebecca]}
+  - {a: Alexandre Dumas, t: [The Count of Monte Cristo, The Three Musketeers]}
+  - {a: Henry Fielding, t: [Tom Jones]}
+  - {a: E. M. Forster, t: [A Room with a View]}
+  - {a: Gabriel García Márquez, t: [One Hundred Years of Solitude]}
+  - {a: Elizabeth Gaskell, t: [North and South]}
+  - {a: William Golding, t: [Lord of the Flies]}
+  - {a: Thomas Hardy, t: ["Tess of the d'Urbervilles"]}
+  - {a: Nathaniel Hawthorne, t: [The Scarlet Letter]}
+  - {a: Joseph Heller, t: [Catch-22]}
+  - {a: Ernest Hemingway, t: [The Old Man and the Sea]}
+  - {a: Victor Hugo, t: [Les Misérables]}
+  - {a: Henry James, t: [The Portrait of a Lady]}
+  - {a: Franz Kafka, t: [The Metamorphosis]}
+  - {a: Rudyard Kipling, t: [Kim]}
+  - {a: Jack London, t: [The Call of the Wild]}
+  - {a: Murasaki Shikibu, t: [The Tale of Genji]}
+  - {a: Erich Maria Remarque, t: [All Quiet on the Western Front]}
+  - {a: J. D. Salinger, t: [The Catcher in the Rye]}
+  - {a: Walter Scott, t: [Ivanhoe]}
+  - {a: William Shakespeare, t: [Hamlet]}
+  - {a: William Makepeace Thackeray, t: [Vanity Fair]}
+  - {a: Leo Tolstoy, t: [War and Peace]}
+  - {a: Anthony Trollope, t: [Barchester Towers]}
+  - {a: Voltaire, t: [Candide]}
+  - {a: Evelyn Waugh, t: [Brideshead Revisited]}
+  - {a: Virginia Woolf, t: [Mrs Dalloway]}

@@ -1,0 +1,38 @@
+:root{--ground:#e9eff4;--ink:#17283b;--blue:#2f5f8a;--line:#a9bdce;--soft:#44586b}
+@media(prefers-color-scheme:dark){:root{--ground:#14202d;--ink:#e6edf3;--blue:#9cc3e4;--line:#3b5167;--soft:#aebdca}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:1.0625rem/1.7 "Libre Caslon Text",Baskerville,Georgia,serif}
+.wrap{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+.mast{background:#2f5f8a;color:#fff;padding:1.5rem 0 1rem}
+.mast a{color:#fff;text-decoration:none}
+.name{font:1.75rem/1.2 "Libre Caslon Display",Baskerville,Georgia,serif}
+nav{display:flex;flex-wrap:wrap;gap:0 1.25rem;margin-top:.5rem;font-size:.95rem}
+nav a{padding:.45rem 0}
+nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+h1,h2{font-family:"Libre Caslon Display",Baskerville,Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.1rem,8vw,3.1rem);margin:2.5rem 0 1rem}
+h2{font-size:1.8rem;margin:3rem 0 .5rem}
+h3{font-size:1.0625rem;margin:2rem 0 .5rem}
+a{color:var(--blue);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.by,.lead,time,dt,footer{color:var(--soft)}
+.tally{margin:2.5rem 0;padding:1.25rem 0;border-block:1px solid var(--line)}
+.tally p{margin:.5rem 0}
+.big{font:3.5rem/1 "Libre Caslon Display",Baskerville,Georgia,serif}
+.big span{font-size:1.35rem}
+progress{appearance:none;width:100%;height:.5rem;border:0;background:var(--line)}
+progress::-webkit-progress-bar{background:var(--line)}
+progress::-webkit-progress-value{background:var(--blue)}
+progress::-moz-progress-bar{background:var(--blue)}
+.posts{list-style:none;padding:0}
+.posts li{padding:.75rem 0;border-bottom:1px solid var(--line)}
+.posts a{display:block;font-size:1.15rem}
+time{font-size:.9rem}
+.jump{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:2fr 3fr;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
+dt{font-size:.95rem}dd{margin:0}dd cite{display:block}
+.done{font-size:.85rem;color:var(--soft)}
+img{max-width:100%;height:auto}
+blockquote{margin:1.5rem 0;padding-left:1.25rem;border-left:1px solid var(--line)}
+footer{margin-top:4rem;padding-bottom:2rem;font-size:.9rem}

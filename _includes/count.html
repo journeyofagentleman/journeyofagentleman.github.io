@@ -1,0 +1,1 @@
+{%- assign n = 0 -%}{%- for x in include.list -%}{%- assign n = n | plus: x.t.size -%}{%- endfor -%}{{ n }}
