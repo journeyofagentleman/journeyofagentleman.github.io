@@ -7,5 +7,5 @@ section: home
 <p>This is a record of one man's attempt to become better read, write a fairer hand, and improve himself generally along the way.</p>
 </section>
 <section><h2>Latest entries</h2>
-{% assign latest = site.posts | slice: 0, 5 %}{% include posts.html posts=latest empty="The first entry is on its way." %}
+{% assign latest = site.categories.journal | slice: 0, 5 %}
 </section>
