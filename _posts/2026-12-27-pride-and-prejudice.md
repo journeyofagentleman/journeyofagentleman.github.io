@@ -6,6 +6,8 @@ section: well-read
 ---
 **Jane Austen, 1813. Verdict: a must.** If you read only one novel from the Regency, read this one. It is sharp, funny and shorter than its reputation, and it has more to say about being a gentleman than most books written on the subject.
 
+For more about the author, see [Jane Austen: Her Life, Her World and Her Books](/2026/12/jane-austen/).
+
 ## The world Jane Austen lived in
 
 The Regency proper ran from 1811 to 1820, when George III was too ill to rule and his son governed in his place as Prince Regent. Three things about the time help to make sense of the book.
