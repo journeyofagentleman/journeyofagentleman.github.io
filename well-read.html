@@ -6,6 +6,8 @@ permalink: /well-read/
 {% assign c = site.data.classics %}{% capture r %}{% include count.html list=c.read %}{% endcapture %}{% capture u %}{% include count.html list=c.to_read %}{% endcapture %}{% assign total = r | plus: u %}
 {% for p in site.posts %}{% if p.title == "Why a Gentleman Should Be Well Read" %}<h1>{{ p.title }}</h1>
 {{ p.content }}{% endif %}{% endfor %}
+<blockquote><p>&ldquo;Education begins the gentleman, but reading, good company, and reflection must finish him.&rdquo;</p>
+<p class="by">Attributed to John Locke</p></blockquote>
 <section class="tally">
 <p class="big">{{ r | strip }} <span>of {{ total }} classics read</span></p>
 <progress value="{{ r | strip }}" max="{{ total }}">{{ r | strip }} of {{ total }}</progress>
