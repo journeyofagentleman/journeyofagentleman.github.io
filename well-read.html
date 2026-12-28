@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Well Read
-section: well-read
 permalink: /well-read/
 ---
 {% assign c = site.data.classics %}{% capture r %}{% include count.html list=c.read %}{% endcapture %}{% capture u %}{% include count.html list=c.to_read %}{% endcapture %}{% assign total = r | plus: u %}
@@ -12,10 +11,7 @@ permalink: /well-read/
 <progress value="{{ r | strip }}" max="{{ total }}">{{ r | strip }} of {{ total }}</progress>
 <p>On loan from the library: <cite>{{ site.on_loan }}</cite>.</p>
 </section>
-<ul class="rooms">
-<li><a href="{{ '/library/' | relative_url }}">Library</a> The classics, the books a gentleman should read, and the poems worth knowing.</li>
-<li><a href="{{ '/reading-notes/' | relative_url }}">Reading Notes</a> The plot in brief, the people in it, and whether it deserves your time.</li>
-</ul>
+{% assign me = site.data.menu | where: "url", page.url | first %}{% include rooms.html list=me.sections %}
 <section><h2>Latest reading notes</h2>
 {% assign notes = site.categories.notes | slice: 0, 5 %}{% include posts.html posts=notes empty="The first set of notes is being written." %}
 </section>

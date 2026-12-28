@@ -13,7 +13,29 @@ In `_posts`, choose Add file > Create new file. Name it `2027-01-05-my-title.md`
     ---
     Your words here.
 
-Use `category: journal`, `category: notes` (Reading Notes) or `category: handwriting`.
+The category decides where the post appears:
+
+| Category | Page |
+|---|---|
+| `journal` | Journal |
+| `notes` | Reading Notes |
+| `informed` | Well Informed |
+| `etiquette` | Etiquette |
+| `handwriting` | Handwriting |
+| `letters` | Letter Writing |
+| `thanks` | Thank-You Cards |
+
+## Change the menu
+
+`_data/menu.yml` runs every menu. Rename, reorder or add a line there and the whole site follows.
+
+## Open a hidden page
+
+Well Spoken, Well Dressed and their sections are ready but hidden. Open the file, such as `well-spoken.md`, write the page, and take out the line `published: false`. It then appears in the menus.
+
+## Add a practice sheet
+
+Upload the PDF to `assets`, then add a line for it in `_data/sheets.yml`.
 
 ## Add a photo
 

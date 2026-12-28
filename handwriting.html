@@ -1,8 +1,26 @@
 ---
-layout: page
-section: handwriting
+layout: area
 title: Handwriting
 permalink: /handwriting/
+lead: Three cursive hands to learn, each a step beyond the last. The practice sheets are free to download and print.
+posts_title: From my own pen
 ---
-<p class="lead">Verses copied out by hand, blots included, so that progress may be judged.</p>
-{% assign list = site.categories.handwriting %}{% include posts.html posts=list empty="The ink is not yet dry on the first page." %}
+{% for s in site.data.sheets %}<section class="level">
+<h2>Level {{ s.level }}: {{ s.name }}</h2>
+{% if s.level == 1 %}{% include hand-1.html %}{% elsif s.level == 2 %}{% include hand-2.html %}{% else %}{% include hand-3.html %}{% endif %}
+<p>{{ s.about }}</p>
+<ul class="files">{% for f in s.files %}
+<li><a href="{{ f.file | prepend: '/assets/' | relative_url }}" download>{{ f.name }}</a> <span>PDF, {{ f.pages }} pages</span></li>{% endfor %}
+</ul>
+</section>
+{% endfor %}
+<section>
+<h2>How to use them</h2>
+<ul>
+<li><strong>Print at 100%, on A4.</strong> &ldquo;Fit to page&rdquo; changes the height of the lines.</li>
+<li><strong>Little and often.</strong> Ten minutes a day will do more than an hour on Sunday.</li>
+<li><strong>Go slowly.</strong> Even letters come first. Speed follows by itself.</li>
+<li><strong>Date every page and keep it.</strong> Copy out the same few lines when you begin and when you finish each level, then put the two side by side.</li>
+</ul>
+<p>When you are ready to use it, there are <a href="{{ '/letter-writing/' | relative_url }}">letters</a> and <a href="{{ '/thank-you-cards/' | relative_url }}">thank-you cards</a> to be written.</p>
+</section>

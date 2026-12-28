@@ -1,6 +1,5 @@
 ---
 layout: default
-section: home
 ---
 <section class="intro">
 <h1>The making of a gentleman, by degrees.</h1>
@@ -8,4 +7,7 @@ section: home
 </section>
 <section><h2>Latest entries</h2>
 {% assign latest = site.categories.journal | slice: 0, 5 %}{% include posts.html posts=latest empty="The first entry is on its way." %}
+</section>
+<section><h2>Where to begin</h2>
+{% assign areas = site.data.menu | where_exp: "a", "a.sections" %}{% include rooms.html list=areas %}
 </section>
