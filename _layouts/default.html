@@ -4,25 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-<meta name="description" content="{{ page.description | default: site.description }}">
+<meta name="description" content="{{ page.description | default: page.lead | default: site.description | escape }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
-<header class="mast"><div class="wrap">
-<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-<nav aria-label="Main">
-<a href="{{ '/' | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>Home</a>
-<a href="{{ '/well-read/' | relative_url }}"{% if page.section == 'well-read' %} aria-current="true"{% endif %}>Well Read</a>
-<a href="{{ '/journal/' | relative_url }}"{% if page.section == 'journal' %} aria-current="page"{% endif %}>Journal</a>
-<a href="{{ '/handwriting/' | relative_url }}"{% if page.section == 'handwriting' %} aria-current="page"{% endif %}>Handwriting</a>
-</nav></div></header>
-{% if page.section == 'well-read' %}<div class="sub"><nav class="wrap" aria-label="Well Read">
-<a href="{{ '/library/' | relative_url }}"{% if page.title == 'Library' %} aria-current="page"{% endif %}>Library</a>
-<a href="{{ '/reading-notes/' | relative_url }}"{% if page.title == 'Reading Notes' %} aria-current="page"{% endif %}>Reading Notes</a>
-</nav></div>{% endif %}
+{% include nav.html %}
 <main class="wrap">{{ content }}</main>
 <footer class="wrap">Written by {{ site.author }}.</footer>
 </body>

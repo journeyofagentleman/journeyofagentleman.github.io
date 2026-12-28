@@ -3,7 +3,6 @@ layout: post
 title: "Jane Austen: Her Life, Her World and Her Books"
 date: 2026-12-27 12:00:00
 category: notes
-section: well-read
 ---
 She published four novels in her lifetime and never put her name on one of them. She was buried under a stone that says nothing about her writing. Two centuries later she is on the Bank of England's ten-pound note. Before opening the books, it is worth meeting the woman.
 

@@ -1,0 +1,3 @@
+<ul class="rooms">
+{% for x in include.list %}{% assign open = site.pages | where: "url", x.url | first %}{% if open %}<li><a href="{{ x.url | relative_url }}">{{ x.name }}</a> {{ x.about }}</li>
+{% endif %}{% endfor %}</ul>

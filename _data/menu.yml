@@ -1,0 +1,85 @@
+# This list runs the menus and the lists of pages. Change it here and the whole site follows.
+#
+# name:     what visitors see
+# url:      the address of the page
+# about:    one line, shown wherever the page is listed
+# category: posts with this category are gathered on that page
+#
+# A page only appears in the menus once it is published. To open a hidden one,
+# take the line "published: false" out of its file.
+
+- name: Well Read
+  url: /well-read/
+  about: The classics, and why they are worth the trouble.
+  sections:
+    - name: Library
+      url: /library/
+      about: The classics, the books a gentleman should read, and the poems worth knowing.
+    - name: Reading Notes
+      url: /reading-notes/
+      about: The plot in brief, the people in it, and whether it deserves your time.
+      category: notes
+    - name: Well Informed
+      url: /well-informed/
+      about: How to follow the news without being led by it.
+      category: informed
+
+- name: Well Mannered
+  url: /well-mannered/
+  about: Etiquette, and the good habit of putting pen to paper.
+  sections:
+    - name: Etiquette
+      url: /etiquette/
+      about: The few rules that matter, and the reasons behind them.
+      category: etiquette
+    - name: Writing
+      url: /writing/
+      about: Handwriting, letters and thank-you cards.
+      sections:
+        - name: Handwriting
+          url: /handwriting/
+          about: Three cursive hands to learn, with free practice sheets.
+          category: handwriting
+        - name: Letter Writing
+          url: /letter-writing/
+          about: How to begin, what to say, and how to sign off.
+          category: letters
+        - name: Thank-You Cards
+          url: /thank-you-cards/
+          about: Five short sentences that people remember.
+          category: thanks
+
+- name: Well Spoken
+  url: /well-spoken/
+  about: Speaking in public, and in company.
+  sections:
+    - name: Public Speaking
+      url: /public-speaking/
+      about: Standing up, speaking up and sitting down again.
+      category: speaking
+    - name: Conversation
+      url: /conversation/
+      about: The art of being good company.
+      category: conversation
+    - name: Poetry Aloud
+      url: /poetry-aloud/
+      about: Verses worth knowing by heart, and how to say them.
+      category: poetry
+
+- name: Well Dressed
+  url: /well-dressed/
+  about: Style and grooming.
+  sections:
+    - name: Style
+      url: /style/
+      about: Dressing well without fuss.
+      category: style
+    - name: Grooming
+      url: /grooming/
+      about: The daily care that makes the rest worthwhile.
+      category: grooming
+
+- name: Journal
+  url: /journal/
+  about: Letters from the road to self-improvement.
+  category: journal

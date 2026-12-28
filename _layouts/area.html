@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign me = nil %}{% for a in site.data.menu %}{% if a.url == page.url %}{% assign me = a %}{% endif %}{% for s in a.sections %}{% if s.url == page.url %}{% assign me = s %}{% endif %}{% for d in s.sections %}{% if d.url == page.url %}{% assign me = d %}{% endif %}{% endfor %}{% endfor %}{% endfor %}
+<h1>{{ page.title }}</h1>
+{% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+{{ content }}
+{% if me.sections %}{% include rooms.html list=me.sections %}{% endif %}
+{% assign list = site.categories[me.category] %}{% if list.size > 0 %}<section><h2>{{ page.posts_title | default: "Latest entries" }}</h2>
+{% include posts.html posts=list %}</section>{% endif %}

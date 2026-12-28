@@ -1,0 +1,19 @@
+# The downloads on the Handwriting page. The files themselves are in assets.
+- level: 1
+  name: a modern hand
+  about: Plain letters, simple joins and no loops. The letters keep their printed shapes, so anyone can read it. Any pen will do.
+  files:
+    - {name: Download the learning sheets, file: cursive-level-1.pdf, pages: 13}
+    - {name: Download the exercises, file: cursive-level-1-exercises.pdf, pages: 2}
+- level: 2
+  name: loops and joins
+  about: Loops arrive, every small letter joins, and the capitals soften. One page teaches the old r, s and z, which makes old letters easier to read.
+  files:
+    - {name: Download the learning sheets, file: cursive-level-2.pdf, pages: 13}
+    - {name: Download the exercises, file: cursive-level-2-exercises.pdf, pages: 2}
+- level: 3
+  name: a Regency-style hand
+  about: A steep slope, thick and thin strokes, and flourished capitals. Best with a pointed nib or a brush pen, though a soft pencil will serve.
+  files:
+    - {name: Download the learning sheets, file: cursive-level-3.pdf, pages: 14}
+    - {name: Download the exercises, file: cursive-level-3-exercises.pdf, pages: 2}

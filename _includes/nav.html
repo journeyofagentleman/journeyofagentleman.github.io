@@ -1,0 +1,20 @@
+{% assign area = nil %}{% assign room = nil %}{% assign desk = nil %}
+{% for a in site.data.menu %}
+{% if a.url == page.url or page.category and a.category == page.category %}{% assign area = a %}{% endif %}
+{% for s in a.sections %}
+{% if s.url == page.url or page.category and s.category == page.category %}{% assign area = a %}{% assign room = s %}{% endif %}
+{% for d in s.sections %}{% if d.url == page.url or page.category and d.category == page.category %}{% assign area = a %}{% assign room = s %}{% assign desk = d %}{% endif %}{% endfor %}
+{% endfor %}
+{% endfor %}
+<header class="mast"><div class="wrap">
+<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<nav aria-label="Main">
+<a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+{% for a in site.data.menu %}{% assign open = site.pages | where: "url", a.url | first %}{% if open %}<a href="{{ a.url | relative_url }}"{% if a.url == page.url %} aria-current="page"{% elsif area.url == a.url %} aria-current="true"{% endif %}>{{ a.name }}</a>
+{% endif %}{% endfor %}</nav></div></header>
+{% if area.sections %}<div class="sub"><nav class="wrap" aria-label="{{ area.name }}">
+{% for s in area.sections %}{% assign open = site.pages | where: "url", s.url | first %}{% if open %}<a href="{{ s.url | relative_url }}"{% if s.url == page.url %} aria-current="page"{% elsif room.url == s.url %} aria-current="true"{% endif %}>{{ s.name }}</a>
+{% endif %}{% endfor %}</nav></div>{% endif %}
+{% if room.sections %}<div class="sub desk"><nav class="wrap" aria-label="{{ room.name }}">
+{% for d in room.sections %}{% assign open = site.pages | where: "url", d.url | first %}{% if open %}<a href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% elsif desk.url == d.url %} aria-current="true"{% endif %}>{{ d.name }}</a>
+{% endif %}{% endfor %}</nav></div>{% endif %}

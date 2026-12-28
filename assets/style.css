@@ -45,3 +45,12 @@ nav a[aria-current]{text-decoration:underline;text-underline-offset:.3em}
 .rooms a{display:block;font:1.8rem/1.3 "Libre Caslon Display",Baskerville,Georgia,serif}
 table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.5}
 th,td{text-align:left;vertical-align:top;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line)}
+.desk{font-size:.95em}
+.level{margin-top:3rem;padding-top:.5rem;border-top:1px solid var(--line)}
+.level h2{margin-top:1rem}
+.hand{display:block;width:100%;height:auto;margin:.75rem 0;color:var(--ink)}
+.files{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.75rem}
+.files li{flex:1 1 15rem}
+.files a{display:block;padding:.6rem 1rem;background:#2f5f8a;color:#fff;text-decoration:none}
+.files a:hover{background:#17283b}
+.files span{display:block;margin-top:.25rem;font-size:.9rem;color:var(--soft)}

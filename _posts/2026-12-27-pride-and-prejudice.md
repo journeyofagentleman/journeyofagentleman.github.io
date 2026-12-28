@@ -2,7 +2,6 @@
 layout: post
 title: Pride and Prejudice
 category: notes
-section: well-read
 ---
 **Jane Austen, 1813. Verdict: a must.** If you read only one novel from the Regency, read this one. It is sharp, funny and shorter than its reputation, and it has more to say about being a gentleman than most books written on the subject.
 
